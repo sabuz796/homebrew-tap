@@ -3,8 +3,8 @@
 # (sabuz796/homebrew-tap), so a tag updates both the GitHub release and the
 # cask in one run. Install line: brew install --cask sabuz796/tap/pi-status-bar
 cask "pi-status-bar" do
-  version "0.0.3"
-  sha256 "ff0a3ecd0dd048e95f8a57a4c6854706ed05a1da527fc7562c24f15b605f95a0"
+  version "0.1.0"
+  sha256 "8d8a62732642647213dede7fc29af35b0efcc97222eb407f2dac5fa105006f1f"
 
   url "https://github.com/sabuz796/pi-status-menubar/releases/download/v#{version}/PiStatusBar-#{version}.dmg"
   name "Pi Status Bar"
